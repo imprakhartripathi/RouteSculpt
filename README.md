@@ -310,6 +310,8 @@ npm run test
 npm run lint
 ```
 
+Workflow test note: patch release for GitHub Actions publish validation.
+
 ---
 
 ## 🎯 Why RouteSculpt?
